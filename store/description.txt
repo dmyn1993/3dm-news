@@ -1,0 +1,36 @@
+3DM NEWS — Pebble Time 2 表盘
+
+3DM 游戏新闻表盘，蒙德里安（Mondrian）网格画风格。
+
+· 3DM 新闻头条轮播（每批 20 条），带每条新闻的配图
+· 新闻配图、标题按文章链接缓存，重启与刷新不重复下载
+· 迷你月历（当月，今天红色标出）、时间、蓝牙、勿扰状态
+· 手表电量（横条）与手机电量（竖条）分开显示
+· 夜间省电模式：放慢轮播、可隐藏图片（默认保留图片）
+· 手机端设置：轮播间隔、刷新间隔、夜间时段与夜间轮播等
+· 离开表盘再回来会记住上次看到第几条
+· 失败的照片自动重试
+
+内容来自 3dmgame.com 新闻页的公开内容，本表盘与 3DM 官方无关。
+
+设置：手机 Pebble app → Settings → 3DM NEWS
+
+---
+
+3DM NEWS — a Pebble Time 2 watchface in the style of Piet Mondrian's grid
+paintings.
+
+· Headlines rotate through the latest 20 stories from 3DM (3dmgame.com), each
+  with its photo
+· Photos and headlines are cached by article link, so restarts and refreshes
+  do not re-download them
+· Mini month calendar, clock, Bluetooth and Do-Not-Disturb status
+· Watch battery (horizontal bar) and phone battery (vertical gauge)
+· Night mode: slower rotation, optional hidden photos
+· Settings on the phone: carousel interval, refresh interval, night window
+· Remembers the headline you were reading across app switches
+· Failed photos retry automatically
+
+Content comes from the public 3dmgame.com news page; not affiliated with 3DM.
+
+Settings: Pebble app → Settings → 3DM NEWS

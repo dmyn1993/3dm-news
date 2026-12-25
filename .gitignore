@@ -1,0 +1,4 @@
+# Build output. The .pbw in the repository root is a committed release artifact.
+build/
+_tmp/
+*.log

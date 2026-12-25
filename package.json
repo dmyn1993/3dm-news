@@ -1,0 +1,78 @@
+{
+  "name": "mondrian-news",
+  "author": "dmyn1993",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "3DM NEWS",
+    "uuid": "9726b795-9a98-494e-a13f-2f0a58dcb5b7",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "capabilities": [
+      "configurable"
+    ],
+    "messageKeys": [
+      "NEWS_TITLE",
+      "NEWS_INDEX",
+      "NEWS_TOTAL",
+      "NEWS_SOURCE",
+      "REQUEST_NEWS",
+      "REQUEST_IMAGE",
+      "IMG_INDEX",
+      "IMG_MODE",
+      "IMG_SEQ",
+      "IMG_TOTAL",
+      "IMG_DATA",
+      "REQUEST_SETTINGS",
+      "SET_CAROUSEL_SEC",
+      "SET_REFRESH_MIN",
+      "SET_NIGHT_ENABLED",
+      "SET_NIGHT_START",
+      "SET_NIGHT_END",
+      "SET_NIGHT_CAROUSEL_SEC",
+      "SET_NIGHT_PHOTOS",
+      "PHONE_BATT_LEVEL",
+      "PHONE_BATT_CHARGING",
+      "QUERY_PHONE_BATT"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "font",
+          "name": "FONT_CJK_10",
+          "file": "fonts/NotoSansCJKsc-DemiLight.otf",
+          "characterList": "resources/fonts/codepoints_calendar.json",
+          "pixelHeight": 10,
+          "compress": "RLE4"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DIGIT_08",
+          "file": "fonts/NotoSansCJKsc-DemiLight.otf",
+          "characterList": "resources/fonts/codepoints_digits.json",
+          "pixelHeight": 8,
+          "compress": "RLE4"
+        },
+        {
+          "type": "font",
+          "name": "FONT_CJK_14",
+          "file": "fonts/NotoSansCJKsc-DemiLight.otf",
+          "characterList": "resources/fonts/codepoints_headline.json",
+          "pixelHeight": 14,
+          "extended": true,
+          "compress": "RLE4"
+        }
+      ]
+    }
+  }
+}
